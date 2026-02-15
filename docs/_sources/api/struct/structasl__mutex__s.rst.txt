@@ -1,0 +1,4 @@
+Struct asl_mutex_s
+==================
+
+.. doxygenstruct:: asl_mutex_s

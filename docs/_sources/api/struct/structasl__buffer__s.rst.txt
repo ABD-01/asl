@@ -1,0 +1,4 @@
+Struct asl_buffer_s
+===================
+
+.. doxygenstruct:: asl_buffer_s

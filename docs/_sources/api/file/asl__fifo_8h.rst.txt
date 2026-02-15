@@ -1,0 +1,5 @@
+File asl_fifo.h
+===============
+
+.. doxygenfile:: asl_fifo.h
+   :allow-dot-graphs:

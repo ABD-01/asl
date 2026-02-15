@@ -1,0 +1,4 @@
+Struct asl_allocator_s
+======================
+
+.. doxygenstruct:: asl_allocator_s

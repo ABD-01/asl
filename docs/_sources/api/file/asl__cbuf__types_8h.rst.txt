@@ -1,0 +1,5 @@
+File asl_cbuf_types.h
+=====================
+
+.. doxygenfile:: asl_cbuf_types.h
+   :allow-dot-graphs:

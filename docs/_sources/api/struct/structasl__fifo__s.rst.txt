@@ -1,0 +1,4 @@
+Struct asl_fifo_s
+=================
+
+.. doxygenstruct:: asl_fifo_s

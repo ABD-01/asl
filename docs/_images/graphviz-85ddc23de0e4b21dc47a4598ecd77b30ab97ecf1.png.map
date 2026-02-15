@@ -1,0 +1,35 @@
+<map id="%1" name="%1">
+<area shape="rect" id="node1" title="asl/defs/asl_iface_composite_priv_types.h" alt="" coords="84,197,412,245"/>
+<area shape="rect" id="node2" title="asl/defs/asl_iface_composite_types.h" alt="" coords="5,293,296,341"/>
+<area shape="poly" id="edge1" title="include" alt="" coords="215,258,176,295,173,291,211,254"/>
+<area shape="rect" id="node3" title="asl/defs/asl_iface_types.h" alt="" coords="758,5,964,53"/>
+<area shape="rect" id="node4" title="asl/defs/asl_types.h" alt="" coords="780,101,942,149"/>
+<area shape="poly" id="edge2" title="include" alt="" coords="864,69,864,101,858,101,858,69"/>
+<area shape="poly" id="edge3" title="include" alt="" coords="765,144,401,199,401,194,764,139"/>
+<area shape="rect" id="node7" title="asl/library/asl_cbuf_types.h" alt="" coords="532,197,753,245"/>
+<area shape="poly" id="edge4" title="include" alt="" coords="794,158,698,199,696,194,792,153"/>
+<area shape="rect" id="node10" title="asl/library/asl_fifo_types.h" alt="" coords="754,293,969,341"/>
+<area shape="poly" id="edge5" title="include" alt="" coords="864,165,864,293,858,293,858,165"/>
+<area shape="rect" id="node13" title="asl/library/asl_lifo_types.h" alt="" coords="993,293,1207,341"/>
+<area shape="poly" id="edge6" title="include" alt="" coords="893,159,935,201,983,243,1057,291,1054,295,980,247,931,205,890,163"/>
+<area shape="rect" id="node16" title="asl/library/asl_util_types.h" alt="" coords="993,197,1206,245"/>
+<area shape="poly" id="edge7" title="include" alt="" coords="936,153,1042,194,1040,199,934,158"/>
+<area shape="rect" id="node5" title="asl/library/asl_cbuf.h" alt="" coords="555,293,730,341"/>
+<area shape="rect" id="node6" title="asl/library/asl_cbuf_priv.h" alt="" coords="320,293,531,341"/>
+<area shape="poly" id="edge8" title="include" alt="" coords="645,261,645,293,640,293,640,261"/>
+<area shape="poly" id="edge9" title="include" alt="" coords="576,254,480,295,478,290,573,249"/>
+<area shape="rect" id="node8" title="asl/library/asl_fifo.h" alt="" coords="573,389,741,437"/>
+<area shape="rect" id="node9" title="asl/library/asl_fifo_priv.h" alt="" coords="765,389,970,437"/>
+<area shape="poly" id="edge10" title="include" alt="" coords="798,351,709,391,707,386,795,346"/>
+<area shape="poly" id="edge11" title="include" alt="" coords="867,357,869,389,864,389,861,357"/>
+<area shape="rect" id="node11" title="asl/library/asl_lifo.h" alt="" coords="1008,389,1176,437"/>
+<area shape="rect" id="node12" title="asl/library/asl_lifo_priv.h" alt="" coords="1199,389,1403,437"/>
+<area shape="poly" id="edge12" title="include" alt="" coords="1099,357,1096,389,1091,389,1094,357"/>
+<area shape="poly" id="edge13" title="include" alt="" coords="1165,346,1252,386,1250,391,1163,351"/>
+<area shape="rect" id="node14" title="asl/library/asl_util.h" alt="" coords="1459,293,1626,341"/>
+<area shape="rect" id="node15" title="asl/library/asl_util_priv.h" alt="" coords="1232,293,1435,341"/>
+<area shape="poly" id="edge14" title="include" alt="" coords="1027,254,921,295,919,290,1025,249"/>
+<area shape="poly" id="edge15" title="include" alt="" coords="1102,261,1102,293,1097,293,1097,261"/>
+<area shape="poly" id="edge16" title="include" alt="" coords="1222,244,1447,291,1459,293,1458,299,1446,296,1221,249"/>
+<area shape="poly" id="edge17" title="include" alt="" coords="1173,249,1276,290,1274,295,1171,254"/>
+</map>
